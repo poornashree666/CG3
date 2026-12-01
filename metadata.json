@@ -1,0 +1,6 @@
+{
+  "name": "Smart Farming 3D Simulator",
+  "description": "Interactive browser-based 3D farm simulator built with Three.js and WebGL demonstrating crop growth stages, irrigation sprinklers, weather simulation, tractor animation, and farm telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
